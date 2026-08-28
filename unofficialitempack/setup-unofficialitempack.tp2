@@ -13,6 +13,10 @@ LANGUAGE ~Italian~
          ~it_IT~
          ~unofficialitempack/tra/it_IT/setup-unofficialitempack.tra~
 
+LANGUAGE ~French~
+        ~fr_FR~
+         ~unofficialitempack/tra/fr_FR/setup-unofficialitempack.tra~
+
 BEGIN @0
 
 COPY ~unofficialitempack/Items~ ~override~

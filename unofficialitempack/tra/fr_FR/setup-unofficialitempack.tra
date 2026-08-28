@@ -1,0 +1,799 @@
+@0    = ~Unofficial Item Pack~
+@1    = ~Cette pierre-sésame crée une zone de ténèbres qui semble absorber la lumière ambiante. Enveloppée de ténèbres, la forme de la pierre est difficile à distinguer. Quand elle est utilisée comme pierre ioun, une ombre enveloppe complètement le porteur et le protège contre les attaques des créatures des ténèbres même les plus féroces.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Protection contre le Plan Négatif
+
+Poids : 1~
+
+@2    = ~Trois symboles sacrés qui, réunis, forment un disque, le symbole de Amaunator. Il contient encore des résidus du pouvoir perdu du dieu du soleil et peut être utilisé pour générer des rayons de soleil une fois par jour.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Rayon de soleil une fois par jour
+
+Poids : 1~
+
+@3    = ~C'est le masque reconstitué du roi Strohm III. Lorsque vous le mettez sur votre visage, le monde qui vous entoure prend des couleurs étranges. Le masque permet au porteur de voir les choses telles qu'elles sont vraiment.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Vision véritable une fois par jour
+
+Capacités d'équipement :
+- Classe d'armure : +1
+
+Poids : 1~
+
+@4    = ~Médaillon de très belle facture, du genre de ceux donnés à une personne à qui l'on tient beaucoup. Un enchantement mineur y renferme les figures de <CHARNAME> et Jaheira, en faisant un très beau souvenir. Une des faces a été souillée, mais cela reste quand même un beau cadeau. Quand Jaheira porte le médaillon à son cou, elle paraît beaucoup plus détendue.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Points de vie : +5
+– Charisme : +1
+- Classe d'armure : +1
+
+Poids : 1~
+
+@5    = ~Les gemmes dans lesquelles la liche Deirex emprisonne les âmes de ses adversaires. Une personne vraiment maléfique pourrait essayer d'absorber la vitalité des guerriers drows emprisonnés. Cependant, ceci demande beaucoup de concentration, et l'utilisateur ne pourrait pas lancer de sorts.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Transformation de Tenser une fois par jour
+
+Poids : 1~
+
+@6    = ~Forgée par les drows, cette masse d'armes a été spécialement traitée pour résister aux rayons du soleil. Elle a été conçue par la race souterraine en vue d'effectuer des raids à la surface... Son métal noir luit d'un poison sombre qu'elle semble générer elle-même, et cause des dégâts impressionnants en cas d'impact.
+
+Cette masse d'armes semble presque vivante ; elle paraît chaude au toucher et semble vouloir glisser des mains de ceux qu'elle n'aime pas... à savoir les drows ou leurs semblables. Dans les mains d'une autre personne, elle n'est guère plus utile qu'un poids mort.
+
+PARAMÈTRES :
+
+Capacités de combat :
+- Toute cible touchée doit réussir un jet de sauvegarde contre le poison ou subir 2 points de dégâts par round pendant 1 tour
+
+TAC0 : +3
+Dégâts : 1d6+4 (contondants)
+Facteur de vitesse : 6
+Type de compétence : masse d'armes
+Type : arme à une main
+Nécessite : 9 en Force
+
+Poids : 7~
+
+
+@7    = ~La cape de déplacement est un objet magique qui modifie subtilement l'image de son porteur. Celui-ci semble se trouver à 15 cm (dans n'importe quelle direction) de l'endroit où il se situe vraiment. Très utile en combat, cette cape a cependant tendance à fatiguer les yeux des compagnons du porteur...
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Classe d'armure : +4 contre les projectiles
+- Jet de sauvegarde contre la mort : +2
+- Jet de sauvegarde contre les souffles : +2
+- Jet de sauvegarde contre les baguettes : +2
+
+Poids : 3~
+
+
+@8    = ~On sait peu de choses sur cet objet, si ce n'est que la griffe elle-même a été prélevée sur le cadavre de Kazgaroth, la bête géante. Cet objet est doté de plusieurs enchantements qui s'activent dès que la griffe est portée en anneau. L'image du porteur se trouble alors et il devient plus difficile de l'atteindre à l'aide d'armes ou de sorts. Cet objet présente toutefois un inconvénient : il se nourrit apparemment du sang de son porteur. Aussi, le porteur de la griffe se sent-il souvent faible, ce qui le rend plus vulnérable aux effets des poisons.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Constitution : -2
+- Classe d'armure : +1, +4 contre les projectiles
+- Jet de sauvegarde contre la mort : -3
+- Jet de sauvegarde contre les baguettes : +3
+- Jet de sauvegarde contre la métamorphose : +3
+- Jet de sauvegarde contre les souffles : +3
+- Jet de sauvegarde contre les sorts : +3
+- Peut uniquement être retiré par un sort de Délivrance de la malédiction
+
+Poids : 1~
+
+@9    = ~Tissée par les meilleurs artisans elfes, cette cotte de maille semble faite de tissu plutôt que de métal. Elle peut être portée quasiment sans malus par les voleurs et les guerriers-mages.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Crochetage : -5 %
+- Détection des pièges : -5 %
+- Vol à la tire : -20 %
+- Furtivité : -10 %
+- Le lancer de sort n'est pas empêché
+
+Classe d'armure : 3 (1 contre les armes tranchantes, 5 contre les armes contondantes)
+Nécessite : 5 en Force
+
+Poids : 8~
+
+@10    = ~Ce seau sacré du dieu Tyr signifie que son porteur est un agent de sa justice et a la permission d'exécuter ceux qu'il ou elle jugera malfaisants.
+
+La personne porte cette puissante amulette est protégée contre le mal et son esprit est clair.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Protection contre le mal
+– Immunisé contre le charme
+– Immunisé contre la confusion
+
+Poids : 0~
+
+@11    = ~En serrant ce talisman très fort, l'utilisateur se retrouve immédiatement téléporté par magie à un endroit prédéfini. Ce talisman de foyer ardent en particulier a été conçu pour amener son utilisateur à un refuge caché au cœur d'une forêt dans Amn.
+
+La magie entropique fournissant plus de pouvoir que nécessaire, le talisman peut aussi être utilisé pour des transferts rapides de courte distance.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Porte dimensionnelle trois fois par jour
+
+Poids : 1~
+
+@12    = ~Bandeau doré trouvé dans la tombe scellée du cimetière de Franc-Marché. Terni par les ans, il porte le symbole encore discernable de Waukyne.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Charisme : +2
+- Le porteur est sous l'effet d'un sort de Chance
+
+Poids : 1~
+
+@13    = ~Le cristal que vous avez récupéré auprès de l'avatar de Kurtulmak, dont l'essence était emprisonnée. Les kobolds semblent le vénérer plus que tout au monde.
+
+On dirait que les pouvoirs magiques du morceau de cristal peut servir à absorber les sorts des ennemis.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Rayon rubis d'inversion une fois par jour
+
+Poids : 18~
+
+@14    = ~Bouh est un petit hamster hirsute, tout ce qu'il y a de plus ordinaire (en apparence tout au moins). Mais Minsc est persuadé qu'il s'agit d'un hamster géant miniature de l'espace.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Boo peut sentir le mal !
+
+Poids : 1~
+
+@15    = ~Faite de peau humaine traitée avec le sang d'un noble dragon, cette armure émet une puanteur de mort. Elle ne peut être portée que par une personne entièrement vouée aux forces du mal.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Jets de sauvegarde : +4
+- Résistance à la magie : +20 %
+- Furtivité : +20 %
+
+Classe d'armure : 3 (5 contre les armes perforantes et les projectiles)
+Nécessite : 3 en Force
+
+Poids : 5~
+
+@16    = ~Ce saphir étoilé constitue la prison de l'âme de Malla, une jeune femme innocente. Il a la capacité de flotter au-dessus de la tête et d'agir comme une pierre d'Ioun. Néanmoins, seule une personne sans scrupules pourrait envisager d'utiliser un tel objet !
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Dextérité : +1
+– Constitution : +1
+– Constitution : +1
+– Points de vie : +10
+
+Poids : 2~
+
+@17    = ~Un manquement à l'étiquette obligea le parvenu Andor Licon à affronter en duel le baron Eeirk, héritier d'un roi guerrier. Bien qu'ils semblaient être de forces égales, Andor se sentit bizarrement affaibli après chaque coup de l'épée de famille du baron. Pris de panique, il ordonna à ses gardes de tuer Eeirk. Malgré ses justifications, on pouvait remarquer que le jeune noble avait positionné ses hommes avant même le début du combat. Et quoi qu'il n'ait déclaré que du mépris pour la magie noire de la lame maléfique de son adversaire, il se fit une petite fortune en la vendant.
+
+PARAMÈTRES :
+
+Capacités de combat :
+- Chaque fois que la cible est touchée, elle subit un malus cumulatif de 2 points à son TAC0 pendant 2 tours
+– Chaque fois que la cible est touchée, 2 points de vie sont drainés de la cible et transférés au porteur. Le porteur ne sera pas soigné au-delà de son maximum de points de vie.
+
+TAC0 : +4
+Dégâts : 1d12+4 (tranchant)
+Facteur de vitesse : 6
+Type de compétence : épée à deux mains
+Type : arme à deux mains
+Nécessite : 14 en Force
+
+Poids : 10~
+
+@18    = ~Katana de la Confrerie ecarlate~
+
+@19    = ~Lorsqu'un membre de la Confrérie Écarlate tue l'un des « grands ennemis » de cette organisation, il est souvent récompensé par cette épée. En revanche, personne ne sait comment cette épée est arrivée dans Féérune depuis le monde de Faucongris (où siège la confrérie). Une fois dégainé, ce katana luit d'une couleur rouge sang.
+
+PARAMÈTRES :
+
+Capacités de combat :
+- Une attaque supplémentaire par round
+- La cible subit 6 points de dégâts de poison par round pendant 2 rounds (jet de sauvegarde contre la mort pour annuler)
+
+TAC0 : +3
+Dégâts : 1d10+3 (tranchant)
+Facteur de vitesse : 1
+Type de compétence : katana
+Type : arme à une main
+Nécessite : 6 en force
+
+Poids : 2~
+
+@20    = ~Katana~
+
+@21    = ~Katana de la Confrérie écarlate~
+
+@22    = ~Gourmet d'Outreterre~
+
+@23    = ~Le pédoncule oculaire d'un Orbe Ancien, qui ne voulait vraiment pas s'en séparer, ingrédient magique très puissant.
+
+S'il est consommé, l'utilisateur recevra une partie de la sagesse d'un Orbe Ancien.
+
+PARAMÈTRES :
+
+Sagesse : +1 en permanence
+Capacité spéciale : le pédoncule oculaire disparaît après usage
+Utilisation : placez-le dans un emplacement d'objet rapide
+
+Poids : 5~
+
+@24    = ~Le sang du prince kuo-toa, ingrédient magique très puissant.
+
+S'il est consommé, l'utilisateur recevra une partie de la dextérité d'un kuo-toa.
+
+PARAMÈTRES :
+
+Dextérité : +1 en permanence
+Capacité spéciale : le sang disparaît après usage
+Utilisation : placez-le dans un emplacement d'objet rapide
+
+Poids : 5~
+
+@25    = ~C'est du sang d'un géancéphale, ingrédient magique très puissant. De la matière grise gluante flotte dans le sang noirâtre.
+
+S'il est consommé, l'utilisateur recevra une partie de l'intelligence d'un géancéphale.
+
+PARAMÈTRES :
+
+Intelligence : +1 en permanence
+Capacité spéciale : le sang disparaît après usage
+Utilisation : placez-le dans un emplacement d'objet rapide
+
+Poids : 5~
+
+@26    = ~Symboles sacres~
+
+@27    = ~Seuls les plus dévoués des serviteurs de l'Aubemestre peuvent espérer recevoir ces symboles sacrés.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Force : +1
+– Classe d'armure : +1
+– Résistance à la magie : +5 %
+– Permet de mémoriser un sort divin supplémentaire de 6e et 7e niveau.
+
+Poids : 0~
+
+@28    = ~Seuls les plus dévoués des serviteurs de la Sentinelle peuvent espérer recevoir ces symboles sacrés.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Force : +1
+– Classe d'armure : +1
+– Résistance à la magie : +5 %
+– Permet de mémoriser un sort divin supplémentaire de 6e et 7e niveau.
+
+Poids : 0~
+
+@29    = ~Seuls les plus dévoués des serviteurs du Seigneur des Tempêtes peuvent espérer recevoir ces symboles sacrés.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Force : +1
+– Classe d'armure : +1
+– Résistance à la magie : +5 %
+– Permet de mémoriser un sort divin supplémentaire de 6e et 7e niveau.
+
+Poids : 0~
+
+@30    = ~Seuls les plus dévoués des serviteurs du Gnome de la Forêt peuvent espérer recevoir ces symboles sacrés.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Force : +1
+– Classe d'armure : +1
+– Résistance à la magie : +5 %
+– Permet de mémoriser un sort divin supplémentaire de 6e et 7e niveau.
+
+Poids : 0~
+
+@31    = ~Seuls les plus dévoués des serviteurs de la Maîtresse de la Nuit peuvent espérer recevoir ces symboles sacrés.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Force : +1
+– Classe d'armure : +1
+– Résistance à la magie : +5 %
+– Permet de mémoriser un sort divin supplémentaire de 6e et 7e niveau.
+
+Poids : 0~
+
+@32    = ~Seuls les plus dévoués des serviteurs du Dieu Amputé peuvent espérer recevoir ces symboles sacrés.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Force : +1
+– Classe d'armure : +1
+– Résistance à la magie : +5 %
+– Permet de mémoriser un sort divin supplémentaire de 6e et 7e niveau.
+
+Poids : 0~
+
+@33    = ~Il s'agit de l'arme de Dominique Harl, un paladin aveugle qui voyageait beaucoup dans Féérune. Quand il était attaqué, Dominique libérait la brume noire qui donne son nom à la hallebarde, et qui a le potentiel d'aveugler tous ceux qui se trouvent à moins de 1,5 mètre. Cela lui conférait un avantage, puisque lui vivait toute sa vie dans l'obscurité, ne voyant que par la lumière de la foi. Dominique finit par tomber au combat, et on retrouva au cœur d'une forêt profonde son corps meurtri par des créatures de la nuit pour qui l'obscurité était encore plus naturelle.
+
+PARAMÈTRES :
+
+Capacités de combat :
+– Chaque fois que la cible est touchée, elle doit réussir un jet de sauvegarde contre les sorts pour ne pas être aveuglée pendant 3 rounds
+
+TAC0 : +4
+Dégâts : 1d10+4 (perforant)
+Facteur de vitesse : 5
+Type de compétence : hallebarde
+Type : arme à deux mains
+Nécessite : 13 en Force
+
+Poids : 10~
+
+@34    = ~Ce ceinturon augmente considérablement la Constitution de son porteur. Le roi Violos s'en servit pour mener une expédition contre des trolls des marais. Il avait été gravement malade l'hiver précédent et n'avait pas retrouvé sa santé passée. La ceinture lui permit de prolonger sa vie de plusieurs années et rendit à ses hommes leur confiance en leur roi.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Constitution : 18
+
+Poids : 2~
+
+@35    = ~Nouveaux objets~
+
+@36    = ~Découpeur d'innocents
+Ce hachoir géant qui ressemble à une hache a obtenu son nom alors qu'il était dans les mains d'Oswell Breck, un boucher du quartier des Gratte-papiers de Sigil. L'histoire raconte qu'un jour, ce citoyen aimable et respecté s'est déchaîné dans une folie meurtrière et sanglante qui a duré dix jours et dix nuits. Le hachoir en main, Oswell parcourut les rue du quartier, découpant brutalement tout homme, toute femme ou tout enfant assez malchanceux pour croiser son chemin, jusqu'à ce que la Dame elle-même intervienne. Il semblerait qu'il souffrait d'une maladie étrange qui détériorait lentement son corps et que c'est cette même maladie qui avait miné son esprit et déclenché sa frénésie meurtrière.
+
+L'origine de cet instrument de carnage est entourée de mystères. Malgré tout, les nombreux magiciens et savants qui ont examiné l'arme abandonnée après qu'Oswell a subit un sort de Labyrinthe ont décrit la nature de son enchantement. Le hachoir semble se nourrir de ses victimes, absorbant leur force vitale et la transférant à son porteur.
+
+PARAMÈTRES :
+
+Capacités de combat :
+– Chaque fois que la cible est touchée, 2 points de vie sont drainés de la cible et transférés au porteur. Le porteur ne sera pas soigné au-delà de son maximum de points de vie.
+
+TAC0 : +3
+Dégâts : 2d4 +3 (tranchant)
+Facteur de vitesse : 0
+Type de compétence : dague
+Type : arme à une main
+Nécessite : 3 en force
+
+Poids : 5~
+
+@37    = ~Dague~
+
+@38   = ~Découpeur d'innocents~
+
+@39    = ~Objets de SoD~
+
+@40    = ~Pour frapper par surprise, la plupart des voleurs préfèrent les lames, mais pas tous. Que ce soit par conviction religieuse, choix personnel ou anti-conformisme, certains préfèrent employer une arme contondante.
+
+PARAMÈTRES :
+
+Capacités de combat :
+- Rend la cible inconsciente pendant 2 rounds en cas d'attaque sournoise réussie (jet de sauvegarde contre la mort pour annuler)
+
+TAC0 : +2
+Dégâts : 1d6+2 (contondant)
+Facteur de vitesse : 2
+Type de compétence : gourdin
+Type : arme à une main
+Nécessite : 
+ 5 en Force
+
+Poids : 3~
+
+@41    = ~Gourdin~
+
+@42    = ~Brise-échine =2~
+
+@43    = ~Fabriqués avec la meilleure peau de daim, cette paire de gants a évidemment été conçue pour des mains de gnome (même si les nains et autres races plus petites pourraient probablement les utiliser également). Au porteur adéquat, les gants offrent protection et confort en proportion égale. Ils forment comme une seconde peau et l'utilisateur devient plus sensible à ce que font ses mains, ce qui augmente l'agilité et la dextérité du porteur.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Dextérité : +2 (gnomes), +1 (petites-personnes, nains et gobelins)
+- Vol à la tire : +25 %
+- Pose de pièges : +25 %
+
+Poids : 2~
+
+@44    = ~Gantelets~
+
+@45    = ~Gants d'agilité~
+
+@46    = ~Ces gantelets aident à traquer et tuer les proies. S'ils sont prisés des chasseurs et des voleurs de tous horizons, leur véritable potentiel n'est révélé que lorsqu'ils sont portés par un traqueur. Fabriqués en cuir souple avec des lanières aux boucles en laiton sur les côtés, ces gantelets sont souvent ornés de silhouettes brodées d'animaux tels que le cerf, le renard, ou, dans le cas de cette paire, le loup.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Dextérité : +1
+- Se cacher dans l'ombre : +15 % (+30 % pour les traqueurs)
+- Multiplicateur d'attaque sournoise : +1 (traqueurs uniquement)
+
+Poids : 2~
+
+@47    = ~Gantelets~
+
+@48    = ~Gantelets du traqueur~
+
+@49    = ~Cette cornemuse violette possède une texture étrange et duveteuse. En y regardant de plus près, la cornemuse semble être faite dans la peau d'une quelconque créature dont les tentacules servent de tuyaux. Quand on en joue, la cornemuse gronde et stridule comme une bête agonisante.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Éclat sonore deux fois par jour
+  Dégâts : 4d8 soniques (Bouffon), 2d8 (autres) (jet de sauvegarde contre les souffles pour moitié)
+  Spécial : rend sourd pendant 3 rounds (jet de sauvegarde contre les souffles pour annuler)
+  Zone d'effet : rayon de 4,5 m autour du barde
+
+Poids : 3~
+
+@50    = ~Cornemuse~
+
+@51    = ~Cornemuse hurlante~
+
+@52    = ~Bien que cette cape gris foncé semble être faite en pierre, elle est aussi douce et flexible qu'un tissu. Elle permet à son porteur de prendre l'apparence d'une statue une fois par jour. Ces capes sont souvent portées par les duergars, car ce sont eux qui les ont conçues, mais on en trouve parfois à la surface.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Résistance aux dégâts physiques : +5 %
+- Protège contre les coups critiques
+
+Capacités de charge :
+- Forme de statue une fois par jour.
+  Classe d'armure : 0
+
+  Jets de sauvegarde : +3
+  Dextérité : -3
+  Durée : 5 tours
+Poids : 2~
+
+@53    = ~Cape~
+
+@54    = ~Cape de la gargouille~
+
+@55    = ~Cette majestueuse couronne, dorée et scintillante, est en réalité constituée d'or factice et les « gemmes » qui la décorent ne sont que des morceaux de verre teinté. La couronne permet à son porteur de préparer des sorts supplémentaires, mais lui remplit l'esprit de connaissances illusoires. 
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Permet de mémoriser 2 sorts de magicien supplémentaires de niveau 3, 1 de niveau 4 et 1 de niveau 5
+- Connaissances : -30
+
+Poids : 1~
+
+@56    = ~Couronne~
+
+@57    = ~Couronne de mensonges~
+
+@58    = ~Ce chapeau pointu de magicien est orné du titre de son propriétaire, tracé à l'aide de paillettes criardes. Le chapeau de magicien rend son porteur bien plus rapide, que ce soit pour lancer des sorts ou courir. Après tout, un magicien qui fuit un combat pourra aussi fuir le combat suivant.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Vitesse d'incantation : +1
+- Vitesse de déplacement : +2
+
+Poids : 0~
+
+@59    = ~Chapeau~
+
+@60    = ~Chapeau de magicien~
+
+@61    = ~Il y a près d'un siècle, le paladin de Lathandre Edythe Clairvœu ordonna la confection de ce heaume dans le but d'affronter un puissant vampire. Durant ses nombreuses années en tant que chevalier du Seigneur de l'Aube, Dame Clairvœu avait accumulé des richesses qui servirent à la préparation de sa quête. Après avoir traqué le vampire jusqu'à la Cité des Morts d'Eauprofonde, elle assembla un groupe d'aventuriers et les mena dans l'antre du monstre. Un seul d'entre eux survécut. Couvert de sang et les yeux exorbités, tenant à la main le heaume de Dame Clairvœu, il raconta comment, dans les dédales cauchemardesques, le vampire les avait massacrés un par un. Ces galeries furent découvertes lors d'une enquête menée dans la Cité des Morts, mais elles étaient toutes effondrées. Il ne restait aucune trace du vampire.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Immunité contre la peur, le charme et la paralysie.
+- Protège contre les coups critiques
+
+Poids : 1~
+
+@62    = ~Bandeau~
+
+@63    = ~Bandeau de mire~
+
+@64    = ~La guerrière qui portait autrefois cette armure mourut aux mains d'une amie en qui elle avait confiance. Les taches de sang qui marquent sa trahison se sont depuis assombries et sont devenues marron, contrastant avec le blanc éclatant des os qui composent cette armure. Bien qu'elle rende son porteur peu agréable à regarder, cette armure le protège correctement.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Immunité contre les attaques sournoises
+- Charisme : -1
+
+Classe d'armure : 1 (-2 contre les armes tranchantes)
+Nécessite :
+ 8 en Force
+
+Poids : 20~
+
+@65    = ~Armure de plates~
+
+@66    = ~Armure de plates sanglante en os +2~
+
+@67    = ~L'origine de cette robe violet sombre se perd dans les brumes de l'histoire, mais une vague odeur de magie rassise flotte dans l'air, autour de ce vêtement élimé. Celui qui la portait n'était clairement pas étranger à la Toile. Un examen attentif révèle des motifs de flammes stylisées tissés dans la trame. On dirait que cet artifice complexe a toujours été difficile à discerner, mais même si tel n'était pas le cas au début, des années d'usure ont rendu ces flammes à peine visibles.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Intelligence : +1
+– Classe d'armure : 5
+
+Capacités de charge :
+– Séquenceur de sorts une fois par jour
+
+Poids : 3~
+
+@68    = ~Robe de mage~
+
+@69    = ~Robe d'aptitude arcanique~
+
+@70    = ~Les Egons formaient une famille d'adorateurs très respectée à Lathandre. Ils devaient leur fortune à la protection qu'ils apportaient aux plus faibles. La lignée des Egons s'est éteinte, mais son influence perdure à travers ce bouclier, qui est imprégné d'une partie des pouvoirs du Seigneur de l'Aube en personne.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Classe d'armure : +3
+- Niveau pour repousser les morts-vivants : +2 (prêtres de Lathandre et chasseurs de morts-vivants), +1 (autres)
+
+Nécessite :
+ 12 en Force
+
+Poids : 6~
+
+@71    = ~Écu~
+
+@72    = ~Bouclier des Egons +2~
+
+@73    = ~En dépit de son nom intimidant, cet arc court n'a pas d'histoire macabre. Une rôdeuse elfe du nom de Kitsana a conçu cet arc pour elle-même, et le maniait à une vitesse incroyable. Une nuit, alors qu'ils avaient établi un campement, les membres du groupe de Kitsana essayèrent chacun leur tour de dompter la corde incroyablement fine et la prise courbée unique de cette arme. Nul ne fut aussi maladroit que le guerrier, un vantard du nom de Tirrel, qui manqua non seulement sa cible, mais cassa également la corde. Celle-ci frappa son avant-bras, arrachant un morceau de sa peau. Kitsana et son groupe ne sont plus qu'un lointain souvenir, mais son arc existe toujours.
+
+PARAMÈTRES :
+
+Capacités de combat :
+- 5 % de chances par touche d'accélérer la vitesse du porteur pendant 4 rounds
+
+Capacités d'équipement :
+- Vitesse de déplacement : +2
+
+TAC0 : +2
+Dégâts : +2
+Facteur de vitesse : 4
+Type de compétence : arc court
+Type : arme à deux mains
+Nécessite :
+ 3 en Force
+16 en Dextérité
+
+Poids : 1~
+
+@74    = ~Arc court~
+
+@75    = ~Arrache-chair +2~
+
+@76    = ~Ce carreau est magique et s'embrase dès qu'il est tiré. L'effet est similaire à celui d'un carreau enduit d'huile enflammée.
+
+PARAMÈTRES :
+
+TAC0 : +1
+Dégâts : 1d8+1, +1d3 (feu)
+Type de dégâts : projectile
+Arme à distance : arbalète
+
+Poids : 0~
+
+@77    = ~Carreaux~
+
+@78    = ~Carreau de feu +1~
+
+@79    = ~Ce carreau a été enchanté de façon à se transformer en une énorme boule de glace dès qu'il est décoché. Quand il frappe sa cible, celle-ci subit une vague de froid qui l'engourdit et la brûle entièrement.
+
+PARAMÈTRES :
+
+TAC0 : +1
+Dégâts : 1d8+1, +1d3 (froid)
+Type de dégâts : projectile
+Arme à distance : arbalète
+
+Poids : 0~
+
+@80    = ~Carreaux~
+
+@81    = ~Carreaux de glace +1~
+
+@82    = ~Meilleure boutique d'archerie~
+
+@83    = ~Billes de Feu
+Taillés dans des osselets de salamandres mortes, ces projectiles incendiaires explosent dès qu'ils sont tirés depuis une fronde.
+
+PARAMÈTRES :
+
+Dégâts : 1d4 +1, +1d6 dégâts de feu (jet de sauvegarde contre les sorts pour annuler)
+Type de dégâts : projectile
+Arme à distance : fronde
+
+Poids : 0~
+
+@84    = ~Billes~
+
+@85    = ~Billes de feu +1~
+
+@86    = ~Billes de Glace
+Récupérés à partir du cadavre d'un élémentaire de glace, ces projectiles aiguisés se brisent à l'impact pour faire frissonner la cible d'un froid anormal.
+
+PARAMÈTRES :
+
+Dégâts : 1d4 +1, +1d6 dégâts de froid (jet de sauvegarde contre les sorts pour annuler)
+Type de dégâts : projectile
+Arme à distance : fronde
+
+Poids : 0~
+
+@87    = ~Billes~
+
+@88    = ~Billes de glace +1~
+
+@89    = ~Billes d'Électricité
+Chacune de ces billes de cuivre est modelée autour d'une vertèbre d'une anguille électrique. Au moment de l'impact, elles produisent une puissante décharge sur la cible. 
+
+PARAMÈTRES :
+
+Dégâts : 1d4 +1, +1d6 de dégâts électriques (jet de sauvegarde contre les sorts pour annuler)
+Type de dégâts : projectile
+Arme à distance : fronde 
+
+Poids : 0~
+
+@90    = ~Billes~
+
+@91    = ~Billes d'électricité +1~
+
+@92    = ~Sur ce lourd anneau en acier, un loquet permet d'ouvrir une charnière. Des douzaines de clefs peuvent être placées sur l'anneau, afin de les ranger.
+
+PARAMÈTRES :
+
+Poids : 0~
+
+@93    = ~Porte-clefs~
+
+@94    = ~Porte-clefs~
+
+@95    = ~L'avant de ce plastron lourd en acier est orné d'un dragon de cuivre prenant son envol. La légèreté de ce plastron et la finesse des détails du dragon suggèrent qu'il s'agit de l'œuvre d'un artisan nain.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Résistance au feu : 40 %
+- Jet de sauvegarde contre les souffles : +2
+
+Classe d'armure : 0 (-4 contre les armes tranchantes, -3 contre les armes perforantes et les projectiles)
+Nécessite :
+ 15 en Force
+
+Poids : 30~
+
+@96    = ~Armure de plates complète~
+
+@97    = ~Armure de plates complète de Daeros +1~
+
+@98    = ~Cette épée longue, forgée à l'effigie de la langue d'un diable, a une lame « plus perçante qu'aucun hurlement » si l'on en croit les inscriptions sur sa garde. Elle coupe facilement à travers l'armure et les os, et laisse une traînée d'acide dans les blessures qu'elle inflige. La douleur est si intense que ceux qui en sont victimes peuvent à peine bouger et agonisent.
+
+PARAMÈTRES :
+
+Capacités de combat :
+- 10 % de chances par coup de ralentir la cible pendant 3 rounds (jet de sauvegarde contre les sorts pour annuler)
+
+TAC0 : +3
+Dégâts : 1d8+3, +1d3 (acide)
+Type de dégâts : tranchant
+Facteur de vitesse : 2
+Type de compétence : épée longue
+Type : arme à une main
+Nécessite :
+ 6 en Force
+
+Poids : 2~
+
+@99    = ~Épée longue~
+
+@100    = ~Langue d'acide +3~
+
+@101    = ~Cette figurine d'un pouvoir extraordinaire était précédemment en possession de Drizzt Do'Urden, qui considérait Guenhwyvar comme son compagnon animal de rôdeur. Elle peut être convoquée aux côtés de son maître pendant huit heures chaque jour. Il lui est possible de rester hors du plan astral pendant plus longtemps, mais elle devient alors extrêmement somnolente, à peine capable de tenir sa tête.
+
+PARAMÈTRES :
+
+Capacités de charge :
+– Convoque Guenhwyvar une fois par jour
+
+Poids : 5~
+
+@102    = ~Figurine~
+
+@103    = ~Figurine de Guenhwyvar~
+
+@104    = ~Sablier~
+@105    = ~Sablier de Gond~
+@106    = ~Ces sabliers magiques sont vus comme certains des plus puissants artefacts de Gond. Une fois par jour, il est possible d'utiliser leur pouvoir cachés pour arrêter temporairement le temps. Ce sablier a longtemps été en possession des Mages Cagoulés qui étudiaient son pouvoir.
+
+PARAMÈTRES :
+
+Capacités de charge :
+– Arrêt du temps une fois par jour
+
+Poids : 1~
+
+@107    = ~Bandeau~
+@108    = ~Bandeau de concentration~
+@109    = ~Un adorateur de Nobanion a fabriqué ce bandeau de soie dorée, brodé de lions abstraits sur toute sa longueur, tandis qu'il méditait sur les enseignements de la Crinière de Feu. Une fois le bandeau terminé, l'adorateur découvrit que Nobanion avait récompensé sa fidélité en accordant à l'objet la capacité de conjurer une bouffée de puissance dans son porteur.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- TAC0 : +2 (attaques à main nue)
+- Chance de coup critique : +5 % (attaques à main nue)
+
+Capacités de charge :
+- Puiser dans la puissance divine une fois par jour
+
+Poids : 1~
+
+@110    = ~Anneau~
+@111    = ~Anneau de maladresse profane supérieure~
+@112    = ~Il est difficile de décider si cet anneau est une bénédiction ou une malédiction. Alors qu'il a sauvé nombre de magiciens, beaucoup d'entre eux sont morts par la suite à cause de cet anneau. Cet anneau se comporte comme un canal vers le plan astral, permettant à tout sort d'être lancé de façon presque immédiate. Hélas, la connexion directe avec le plan astral demande une immense concentration et la plus petite distraction provoquera un échec du sort.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Le lancer de sort est instantané
+– Échec des sorts : 30 %
+– Classe d'armure : +1
+
+Poids : 0~
+
+@113    = ~Revision d'Action libre~
+
+@114    = ~Robe~
+@115    = ~Robe de Kangaxx~
+@116    = ~Cette robe puissante était portée par l'ancienne liche Kangaxx qui avait trouvé une façon de lier son essence à cette sphère et s'est rendue insensible à toutes les formes magiques d'emprisonnement. Une partie de cette magie reste présente dans la robe, mais le tissu est complètement imprégné par le mal.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+– Classe d'armure : 3
+– Résistance à la magie : +10 %
+– Immunité aux formes magiques d'emprisonnement
+
+Poids : 6~
